@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+#mycanvas {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  background: black;
+}
+
+.blueprint {
+  background:
+    linear-gradient(rgba(18, 18, 18, 0.8), rgba(18, 18, 18, 0.8)),
+    /* Darkens the image */
+    url("https://static.vecteezy.com/system/resources/thumbnails/052/921/907/small/background-with-grid-blueprint-wireframe-paper-for-architecture-and-tech-projects-self-healing-cutting-mat-design-with-metric-scale-vector.jpg");
+  background-size: cover;
+  background-attachment: fixed; /* Parallax effect */
+  padding: 80px 20px;
+}
